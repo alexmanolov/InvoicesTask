@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="MLOps Vertex AI" id="0">
+    <mxGraphModel dx="1042" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="root0" />
+        <mxCell id="root1" parent="root0" />
+        <mxCell id="b1" value="Data Source&lt;br&gt;(BigQuery / GCS)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="40" y="80" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="Data Prep&lt;br&gt;(BigQuery SQL / Dataproc-Spark)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="330" y="80" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="Vertex AI Pipelines&lt;br&gt;(Kubeflow orchestration)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="890" y="80" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="Feature Store v2&lt;br&gt;(Offline: BigQuery / Online: Bigtable)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="330" y="180" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" value="Model Registry&lt;br&gt;(Vertex AI Registry)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="1190" y="170" width="230" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b7" value="CI/CD Trigger&lt;br&gt;(GitHub Actions / Cloud Build)" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="330" y="280" width="520" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b8" value="Deployment&lt;br&gt;Vertex AI Endpoints / Batch Predictions" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="890" y="280" width="530" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="b9" value="Monitoring&lt;br&gt;Vertex Model Monitoring / Cloud Logging" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="890" y="390" width="530" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="endArrow=block;html=1;" parent="root1" source="b1" target="b2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="endArrow=block;html=1;" parent="root1" source="b2" target="b3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="endArrow=block;html=1;" parent="root1" source="b2" target="b4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="endArrow=block;html=1;" parent="root1" source="b4" target="b5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="endArrow=block;html=1;" parent="root1" source="b5" target="b6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="endArrow=block;html=1;" parent="root1" source="b6" target="b8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="endArrow=block;html=1;" parent="root1" source="b7" target="b3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="endArrow=block;html=1;" parent="root1" source="b8" target="b9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="endArrow=block;html=1;" parent="root1" source="b5" target="b3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4COTr7_ytG2VQUYhWtKu-0" value="" style="endArrow=block;html=1;" edge="1" parent="root1" source="b9" target="b5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="881" y="390" as="sourcePoint" />
+            <mxPoint x="863" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b5" value="Training&lt;br&gt;Vertex AI Training / Custom Jobs" style="rounded=0;whiteSpace=wrap;html=1;" parent="root1" vertex="1">
+          <mxGeometry x="890" y="170" width="260" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
