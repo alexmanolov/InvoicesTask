@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment file (never commit secrets)
+.env
+
+# Logs (keep only placeholder)
+logs/*
+!logs/.gitkeep
+
+# Landing zone (raw data) - keep only placeholder
+landing_zone/*
+!landing_zone/.gitkeep
+
+# Silver layer outputs - keep only placeholder
+data/silver/*
+!data/silver/.gitkeep
+
+# Gold layer outputs - keep only placeholder
+data/gold/*
+!data/gold/.gitkeep
+
